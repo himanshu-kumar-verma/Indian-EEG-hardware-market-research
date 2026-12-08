@@ -12,7 +12,7 @@ The objective of this project is to understand the Indian EEG hardware market, c
 - Market: India
 - Research Type: Secondary Market Research
 - Companies Researched: 11
-- Tools Used: Microsoft Excel
+- Tools Used: Microsoft Excel, Microsoft Word
 
 ## Research Objectives
 
@@ -82,4 +82,4 @@ Market Research | Secondary Research | Competitor Analysis | Data Collection | S
 
 ---
 
-*Disclaimer:* *This is an independent educational and portfolio project based on publicly available information. Company details and product specifications may change and should be confirmed with the respective companies. This project is not affiliated with or endorsed by NEMA AI or any company researched.*
+**Disclaimer:** *This is an independent educational and portfolio project based on publicly available information. Company details and product specifications may change and should be confirmed with the respective companies. This project is not affiliated with or endorsed by NEMA AI or any company researched.*
