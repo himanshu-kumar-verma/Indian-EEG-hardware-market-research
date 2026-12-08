@@ -1,13 +1,12 @@
-# Indian-EEG-hardware-market-research
-Indian EEG Hardware Market Research
+# Indian-EEG-Hardware-Market-Research
 
 A secondary market research project exploring the Indian EEG (Electroencephalography) hardware industry, its key companies, products and potential collaboration opportunities.
 
-Project Overview
+## Project Overview
 
 The objective of this project is to understand the Indian EEG hardware market, compare key companies and identify potential partners for AI-based EEG analysis solutions.
 
-Research Details:
+## Research Details:
 
 - Industry: Healthcare / Medical Technology
 - Market: India
