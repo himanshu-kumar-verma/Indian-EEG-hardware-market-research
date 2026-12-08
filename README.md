@@ -14,7 +14,7 @@ The objective of this project is to understand the Indian EEG hardware market, c
 - Companies Researched: 11
 - Tools Used: Microsoft Excel
 
-Research Objectives
+## Research Objectives
 
 - Identify EEG manufacturers, developers, importers and distributors in India.
 - Research EEG products, channel configurations and technical specifications.
@@ -22,7 +22,7 @@ Research Objectives
 - Explore raw EEG data access and software integration capabilities.
 - Identify potential hardware collaboration partners.
 
-Companies Covered
+## Companies Covered
 
 The research includes:
 
@@ -38,7 +38,7 @@ The research includes:
 - Arena Medical Care
 - Nexus Healthcare
 
-Key Market Findings
+## Key Market Findings
 
 - The Indian EEG market includes domestic manufacturers, technology developers and distributors of international brands.
 - Products range from clinical EEG systems to research-based and wearable EEG devices.
@@ -46,7 +46,7 @@ Key Market Findings
 - Public pricing information is limited for many companies.
 - Raw EEG data access and software compatibility are important factors for potential AI integration.
 
-Potential Collaboration Opportunities
+## Potential Collaboration Opportunities
 
 Five companies were shortlisted for further evaluation:
 
@@ -60,12 +60,12 @@ Recommended first three companies to approach: Axxonet, Allengers and RMS, based
 
 These are preliminary research recommendations, not confirmed partnerships.
 
-Project Deliverables
+## Project Deliverables
 
 - Excel Research Workbook: Company profiles, product specifications, pricing information, comparison and source links.
 - Market Analysis Report: Market landscape, company comparison, collaboration recommendations, opportunities and challenges.
 
-Research Methodology
+## Research Methodology
 
 Information was collected through:
 
@@ -76,10 +76,10 @@ Information was collected through:
 
 Unverified information and unavailable specifications were identified separately rather than assumed.
 
-Skills Demonstrated
+## Skills Demonstrated
 
 Market Research | Secondary Research | Competitor Analysis | Data Collection | Source Verification | Microsoft Excel | Product Comparison | Market Analysis | Business Research
 
 ---
 
-Disclaimer: This is an independent educational and portfolio project based on publicly available information. Company details and product specifications may change and should be confirmed with the respective companies. This project is not affiliated with or endorsed by NEMA AI or any company researched.
+*Disclaimer:* *This is an independent educational and portfolio project based on publicly available information. Company details and product specifications may change and should be confirmed with the respective companies. This project is not affiliated with or endorsed by NEMA AI or any company researched.*
